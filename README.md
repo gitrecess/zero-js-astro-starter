@@ -28,10 +28,11 @@ nothing in the `<script>` budget at all, because the constraints are the point:
   borders meet the separate 3:1 minimum AA sets for non-text contrast.
   `prefers-reduced-motion` and `:focus-visible` are handled globally.
 - **Fluid type and spacing via `clamp()`.** One type scale and one spacing scale,
-  both interpolating with the viewport, so the layout needs no breakpoints. The
-  one width media query the template ships is not a layout one — it sits in
-  `Nav.astro` and offsets in-page anchors against the sticky header, whose height
-  steps at every point the header wraps.
+  both interpolating with the viewport, so the page layout needs no breakpoints.
+  The template ships two width media queries, both for the header in
+  `Nav.astro`: one offsets in-page anchors against the sticky header, whose
+  height steps at every point the header wraps, and one tightens the header's
+  gaps on narrow phones.
 - **A launch switch that actually works.** One flag hides the whole site from
   search engines — see [Going live](#going-live), which explains the part most
   people get wrong.
